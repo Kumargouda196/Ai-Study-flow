@@ -1,0 +1,45 @@
+
+/* AI StudyFlow - Global styles */
+
+:root {
+  --matcha: #A8B99A;
+  --matcha-light: #E9EFE3;
+  --matcha-dark: #526849;
+
+  --ivory: #FFF8E9;
+  --ivory-dark: #F4EEDC;
+
+  --cherry: #D94F70;
+  --cherry-dark: #BD3D5D;
+
+  --text-dark: #344536;
+  --text-muted: #71806B;
+  --border-color: #DCE4D5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--matcha-light);
+  color: var(--text-dark);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+}

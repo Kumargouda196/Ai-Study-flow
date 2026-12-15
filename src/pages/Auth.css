@@ -1,0 +1,160 @@
+
+/* =====================================
+   AI StudyFlow - Login & Register Theme
+   ===================================== */
+
+.auth-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  background-color: var(--matcha-light);
+  font-family: Arial, sans-serif;
+}
+
+/* Authentication card */
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 38px;
+  background-color: var(--ivory);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(52, 69, 54, 0.12);
+}
+
+/* Heading */
+.auth-card h1 {
+  color: var(--matcha-dark);
+  font-size: 29px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.auth-card h2 {
+  color: var(--text-dark);
+  text-align: center;
+  margin: 0 0 12px;
+}
+
+.auth-card p {
+  color: var(--text-muted);
+  text-align: center;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* Form labels */
+.auth-card label {
+  display: block;
+  color: var(--text-dark);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Inputs */
+.auth-card input {
+  width: 100%;
+  padding: 13px 14px;
+  margin-bottom: 18px;
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  outline: none;
+  color: var(--text-dark);
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.auth-card input:focus {
+  border-color: var(--matcha-dark);
+  box-shadow: 0 0 0 3px rgba(168, 185, 154, 0.25);
+}
+
+/* Login and Register button */
+.auth-card button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 8px;
+  background-color: var(--cherry);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.auth-card button:hover {
+  background-color: var(--cherry-dark);
+}
+
+/* Login/Register switch */
+.auth-switch {
+  margin-top: 22px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.auth-switch button {
+  width: auto;
+  padding: 0;
+  margin: 0 0 0 5px;
+  background: transparent;
+  color: var(--cherry);
+  font-weight: 600;
+}
+
+.auth-switch button:hover {
+  background: transparent;
+  color: var(--cherry-dark);
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .auth-container {
+    padding: 15px;
+  }
+
+  .auth-card {
+    padding: 25px 20px;
+  }
+
+  .auth-card h1 {
+    font-size: 25px;
+  }
+}
+
+/* Premium glass login card */
+.auth-container {
+  background:
+    radial-gradient(circle at 15% 15%, #dcebd5, transparent 40%),
+    radial-gradient(circle at 85% 85%, #f8dce3, transparent 35%),
+    #f4f8ef;
+}
+
+.auth-card {
+  background: rgba(255, 248, 233, 0.72);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(52, 69, 54, 0.13);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.auth-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 25px 70px rgba(52, 69, 54, 0.17);
+}
+.auth-error {
+  color: #d93025;
+  font-size: 14px;
+  margin: 8px 0;
+}
